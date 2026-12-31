@@ -1,0 +1,9 @@
+{
+  "name": "new-year-2027-card",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "node serve.js",
+    "start": "node serve.js"
+  }
+}
