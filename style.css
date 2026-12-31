@@ -1,0 +1,21 @@
+#stage{display:grid;touch-action:pan-y;cursor:grab}
+.page{grid-area:1/1;opacity:0;visibility:hidden;transform:translateX(32px);transition:opacity .7s,transform .7s cubic-bezier(.2,.7,.2,1),visibility .7s}
+.page.before{transform:translateX(-32px)}
+.page.active{opacity:1;visibility:visible;transform:none}
+.page.active h2,.page.active p{animation:rise .9s .15s both}
+.page.active p{animation-delay:.35s}
+.collage{position:absolute;inset:0;display:grid;gap:8px;opacity:0;transition:opacity 1s;pointer-events:none}
+.collage.show{opacity:1}
+.slot{position:relative;overflow:hidden;min-width:0;min-height:0}
+.slot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.show img{animation:zoom 6s ease-out both}
+.ctl{width:44px;height:44px;border:1px solid #D9BE87;border-radius:50%;color:#D9BE87;font-size:22px}
+.dot{width:44px;height:44px;display:grid;place-items:center}
+.dot i{width:8px;height:8px;border-radius:8px;background:#D9BE87;opacity:.45;transition:.3s}
+.dot[aria-current] i{width:22px;opacity:1}
+#play{animation:glow 2.6s ease-in-out infinite}
+button:focus-visible{outline:2px solid #F7F1E3;outline-offset:2px}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}}
+@keyframes zoom{from{transform:scale(1.08)}}
+@keyframes glow{50%{box-shadow:0 0 30px 10px rgba(217,190,135,.6)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

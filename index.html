@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Happy New Year 2027</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>tailwind.config={theme:{extend:{colors:{navy:'#0E1A3A',gold:'#D9BE87',ivory:'#F7F1E3',slot:'#1B2A52'},fontFamily:{display:['"Cormorant Garamond"','serif'],body:['Jost','sans-serif']}}}}</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="min-h-screen bg-ivory font-body flex items-center justify-center p-3">
+<main class="relative w-full max-w-[420px] bg-navy text-ivory border border-gold shadow-2xl">
+  <canvas id="fx" class="absolute inset-0 w-full h-full pointer-events-none z-10" aria-hidden="true"></canvas>
+  <div id="stage" class="relative overflow-hidden select-none"></div>
+  <nav class="flex items-center justify-center pb-3" aria-label="Card pages">
+    <button id="prev" class="ctl" aria-label="Previous page">‹</button>
+    <div id="dots" class="flex"></div>
+    <button id="next" class="ctl" aria-label="Next page">›</button>
+  </nav>
+</main>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
