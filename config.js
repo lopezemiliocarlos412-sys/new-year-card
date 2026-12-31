@@ -1,7 +1,7 @@
 // Edit this file to change the words, photos and video.
 window.CARD = {
   photo: n => `${n}.jpg`,
-  video: 'video.mp4',
+  video: 'video2.mov',
   poster: '62.jpg',
   seconds: 5,
   pages: [
