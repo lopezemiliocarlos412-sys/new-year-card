@@ -1,8 +1,8 @@
 // Edit this file to change the words, photos and video.
 window.CARD = {
   photo: n => `${n}.jpg`,
-  video: 'assets/video.mp4',
-  poster: 'assets/62.jpg',
+  video: 'video.mp4',
+  poster: 'poster.jpg',
   seconds: 5,
   pages: [
     { title: 'Happy New Year 2027', text: 'May your year open with warmth, grace and golden moments. Tani di nata mag away' },
